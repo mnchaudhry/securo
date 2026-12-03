@@ -1,0 +1,13 @@
+{
+  "name": "securo-workspace",
+  "private": true,
+  "description": "Repo-level scripts only (dual-repo pipeline). The apps live in backend/ and frontend/.",
+  "scripts": {
+    "pipeline": "node scripts/pipeline.mjs",
+    "pipeline:status": "node scripts/pipeline.mjs status",
+    "pipeline:sync": "node scripts/pipeline.mjs sync",
+    "release": "node scripts/pipeline.mjs release",
+    "release:patch": "node scripts/pipeline.mjs release --patch",
+    "release:minor": "node scripts/pipeline.mjs release --minor"
+  }
+}
