@@ -6,6 +6,8 @@
 #
 # Current topology (2026-11-10):
 #   Frontend   -> Vercel        https://securo.opstintechnologies.com
+#                 (project "securo", team nimun-thing, built from the
+#                 naumanchaudhry101/securo mirror — see GIT_RULES.md)
 #                 (frontend/vercel.json rewrites /api/* to the backend)
 #   Backend    -> Render (here) https://securo-backend-zire.onrender.com
 #   MCP server -> Render (here) https://securo-mcp-dn75.onrender.com
